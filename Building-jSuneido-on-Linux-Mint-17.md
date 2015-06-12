@@ -16,4 +16,6 @@ Now click on the triangle to expand "Installed JREs". Select "Execution Environm
 
 Now go to `File-> Import`, expand "General", and select "Existing project into workspace." Browse to the jSuneido directory and click "OK".
 
-If all has gone fine up to now, expand the jSuneido project (upper-left), right-click on `build.xml`, and select `Run as...-> Ant Build`.
+Right-click on jsuneido (upper-left in the Project Explorer) and select Run As and then JUnit Test. You should get a green bar with stats like: 1018/1073 (6 skipped)
+
+If all has gone fine up to now, expand the jsuneido project (upper-left), right-click on `build.xml`, and select `Run as...-> Ant Build`.
